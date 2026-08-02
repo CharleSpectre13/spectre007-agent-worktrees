@@ -1,0 +1,9 @@
+--- a/src/placeholder.ts
++++ b/src/placeholder.ts
+@@ -0,0 +1,5 @@
++// james lane — green auth gate
++export const ok = true;
++export const wave = 1;
++export function authGate(token: string): boolean {
++  return typeof token === "string" && token.length > 0;
++}
