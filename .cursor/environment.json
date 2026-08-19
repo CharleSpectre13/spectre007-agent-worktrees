@@ -1,0 +1,12 @@
+{
+  "name": "spectre007-agent-worktrees",
+  "user": "ubuntu",
+  "install": "bash .cursor/install.sh",
+  "start": "bash .cursor/start.sh",
+  "terminals": [
+    {
+      "name": "postgres",
+      "command": "tail -F $HOME/.spectre/pg.log"
+    }
+  ]
+}

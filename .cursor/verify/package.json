@@ -1,0 +1,19 @@
+{
+  "name": "spectre-verify",
+  "private": true,
+  "version": "0.0.0",
+  "description": "End-to-end verification harness for the Spectre007 pgvector GraphRAG store",
+  "type": "module",
+  "scripts": {
+    "verify": "tsx verify.ts"
+  },
+  "dependencies": {
+    "pg": "^8.13.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "@types/pg": "^8.11.10",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  }
+}
