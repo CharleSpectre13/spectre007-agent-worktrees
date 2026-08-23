@@ -1,0 +1,19 @@
+{
+  "name": "spectre007-agent-worktrees",
+  "user": "ubuntu",
+  "install": "bash .cursor/install.sh",
+  "start": "bash .cursor/start.sh",
+  "ports": [
+    {
+      "name": "postgres",
+      "port": 5432
+    }
+  ],
+  "terminals": [
+    {
+      "name": "postgres",
+      "command": "tail -F $HOME/.spectre/pg.log",
+      "description": "PostgreSQL 16 + pgvector log for the user-owned Spectre GraphRAG cluster."
+    }
+  ]
+}
